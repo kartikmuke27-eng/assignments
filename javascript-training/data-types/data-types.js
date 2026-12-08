@@ -65,3 +65,13 @@ let itemsAndPrices = [["chicken",200],["carrot",100],["apple",50]];
 console.log("The items are "+items[0]+", "+items[1]+" and "+items[2]);
 console.log("The prices are "+prices[0]+", "+prices[1]+" and "+prices[2]);
 console.log("The items and prices are "+itemsAndPrices[0][0]+" and "+itemsAndPrices[0][1]+", "+itemsAndPrices[1][0]+" and "+itemsAndPrices[1][1]+", "+itemsAndPrices[2][0]+" and "+itemsAndPrices[2][1]);
+
+
+
+//setTimeout is a function in javascript which is used to execute a function after a specified time interval
+
+let foodPrice = new Set();
+ foodPrice.add(200);
+ foodPrice.add(100);
+ foodPrice.add(50); 
+ console.log("The food prices are "+foodPrice);
